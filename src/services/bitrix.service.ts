@@ -15,7 +15,7 @@ export class BitrixService {
     this.baseUrl = webhookUrl.split('/rest/')[0];
   }
 
-  // Tạo contact mới
+  // Tạo contact mới  
   async createContact(contactData: ContactData): Promise<boolean> {
     try {
       const bitrixContact: BitrixContact = {

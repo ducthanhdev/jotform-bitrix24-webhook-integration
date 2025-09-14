@@ -59,7 +59,7 @@ export class IntegrationService {
       }
 
       const exists = await this.bitrixService.contactExists(contactData.email);
-      
+       
       if (exists) {
         return await this.bitrixService.updateContact(contactData.email, contactData);
       } else {
